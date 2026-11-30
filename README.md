@@ -7,12 +7,10 @@ Outside of programming, I nerd out about cosmology and physics, and I’m passio
 ## Currently
 
 - **Building:**
-  - [Inferris](https://github.com/orgs/inferris-com/repositories) - a social platform under construction to encourage meaningful conversation, foster thoughtful community culture, and build shared experiences across gaming networks and engineered activities
+  - [Inferris](https://github.com/orgs/inferris-com/repositories) - a social-gaming platform under construction to encourage meaningful conversation, foster thoughtful community culture, and build shared experiences across gaming networks and engineered activities
   - [Pulsacod](https://github.com/Refrizor/pulsacod) - server instance monitoring and session tracking ecosystem catering toward Mojang servers
 - **Learning:** C++, Machine Learning, advanced Java & TypeScript
 - **Recently Completed:** IBM Full-Stack Software Developer Professional Certificate program
-
-![Profile summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Refrizor&theme=default)
 
 ## What I typically work with
 
@@ -28,19 +26,19 @@ Outside of programming, I nerd out about cosmology and physics, and I’m passio
 
 ## Projects
 
-- [**Inferris API**](https://github.com/inferris-com/inferris-api) - large TypeScript API application for my social-gaming platform
+- [**Inferris API**](https://github.com/inferris-com/inferris-api) - Modular REST API for cross-platform identity, access control, server management, and telemetry.
 - [**Pulsacod**](https://github.com/Refrizor/pulsacod)
-- [**IBM Developer Capstone Project**](https://github.com/Refrizor/xrwvm-fullstack_developer_capstone) - dealership website demo
+- [**IBM Developer Capstone Project**](https://github.com/Refrizor/xrwvm-fullstack_developer_capstone) - Dealership website demo
 - [**Server Tracker (v1)**](https://github.com/Refrizor/server-tracker_v1) - TypeScript REST API + Spigot plugin for server uptime and transient player/session tracking
 - [**Inferris Rewrite (v2)**](https://github.com/Refrizor/inferris-rewrite-v2) - Java plugin REST consumer using Retrofit, Jackson, Guice (DI), and Caffeine (TTL caching)
-- [**timetools-gui**](https://github.com/Refrizor/timetools-gui) - lightweight Java Swing tool for generating/parsing Unix epoch timestamps
+- [**timetools-gui**](https://github.com/Refrizor/timetools-gui) - Lightweight Java Swing tool for generating/parsing Unix epoch timestamps
 
 My [**portfolio**](https://github.com/Refrizor/portfolio) is its own application over yonder.
 
 ## 2026 Goals
 
-- Ship **Pulsacod**
-- Open-source the initial version of the Inferris API
+- Ship **Inferris API**
+- Work on more open-source projects
 - Deepen understanding in Machine Learning
 - Improve knowledge in C++, Java, TS, and algorithmic problem-solving
 - Learn Java Spring
