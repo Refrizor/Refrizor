@@ -2,8 +2,6 @@ Hi, I’m Devin (Refrizor). Full-stack developer - Java, TypeScript/JavaScript, 
 
 Outside of programming, I nerd out about cosmology and physics, and I’m passionate about psychology, creative writing, and social impact- especially human/civil rights. I’m drawn to systems, stories, and how people think. And coffee!
 
----
-
 ## Currently
 
 - **Building:**
