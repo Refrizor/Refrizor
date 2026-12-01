@@ -24,7 +24,7 @@ Outside of programming, I nerd out about cosmology and physics, and I’m passio
 ## Projects
 
 - [**Inferris API**](https://github.com/inferris-com/inferris-api) - Modular REST API for cross-platform identity, access control, server management, and telemetry.
-- [**Inferris Plugins**](https://github.com/inferris-com/inferris-plugins) - Inferris server plugins (Velocity, Paper) and shared infrastructure/libraries. Uses Inferris API.
+- [**Inferris Plugins**](https://github.com/inferris-com/plugins) - Inferris server plugins (Velocity, Paper) and shared infrastructure/libraries. Uses Inferris API.
 - [**IBM Developer Capstone Project**](https://github.com/Refrizor/xrwvm-fullstack_developer_capstone) - Dealership website demo
 - [**Staff Utils**](https://github.com/Refrizor/staff-utils-papermc) - Small but fun open-source staff utils plugin catering toward Mojang Paper servers.
 - [**timetools-gui**](https://github.com/Refrizor/timetools-gui) - Lightweight Java Swing tool for generating/parsing Unix epoch timestamps
